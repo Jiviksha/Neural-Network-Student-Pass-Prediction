@@ -13,7 +13,7 @@ Features
 - Model training and accuracy evaluation
 - Pass probability prediction
 
-Technologies Used
+Technologies Used 
 
 - Python
 - NumPy
