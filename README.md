@@ -29,6 +29,7 @@ Future Enhancements
 - Use larger and more diverse datasets.
 - Add data visualization for student performance.
 - explore additional activation functions.
+  
 Neural Network Architecture
 
 This project uses a Feedforward Neural Network with:
